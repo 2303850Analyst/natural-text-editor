@@ -1,0 +1,4 @@
+interface:
+  display_name: "Natural Text Editor"
+  short_description: "Редактура текста с контролем смысла, фактов и стиля"
+  default_prompt: "Используй $natural-text-editor: отредактируй указанный текст, сохрани смысл и источники, верни чистовую версию."
