@@ -2,6 +2,10 @@
 
 Codex Skill для содержательной и языковой редактуры русскоязычных и англоязычных текстов. Убирает канцелярит, повторы, шаблонные формулировки и слабую аргументацию, сохраняя факты, терминологию, цитаты и источники.
 
+**Developed by [Sychikov Vladimir](https://github.com/2303850Analyst).**
+
+This project is publicly available as a contribution to the open-source and Codex community. Community contributions, feedback, and improvements are welcome.
+
 ## Возможности
 
 - 60 редакторских паттернов с пояснениями и примерами.
@@ -13,7 +17,7 @@ Codex Skill для содержательной и языковой редакт
 
 Требования: Codex с поддержкой Skills; Python 3.9+ для автоматических проверок. Внешние Python-зависимости не нужны.
 
-После публикации репозитория:
+Для установки:
 
 ```bash
 git clone https://github.com/2303850Analyst/natural-text-editor.git ~/.agents/skills/natural-text-editor
@@ -79,3 +83,12 @@ tests/
 Версия 1.0.0. Инструмент редактирует стиль, а не определяет авторство текста и не проверяет заимствования по внешним базам. Проценты оригинальности и результаты ИИ-детекторов не гарантируются. Независимое сравнение качества с коммерческими редакторами пока не проведено. При использовании в академической работе необходимо соблюдать правила организации по авторству, цитированию и раскрытию применения ИИ.
 
 Научные и практические источники собраны в [references/research.md](references/research.md).
+
+## Contributing
+
+Pull requests and issues are welcome. You can contribute editorial patterns, language and genre profiles, test cases, bug fixes, or documentation improvements. Please include examples and relevant tests with proposed changes.
+
+- [Open an issue](https://github.com/2303850Analyst/natural-text-editor/issues/new)
+- [Submit a pull request](https://github.com/2303850Analyst/natural-text-editor/pulls)
+
+Contributions are subject to the repository's [license](LICENSE).
